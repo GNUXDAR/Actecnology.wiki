@@ -7,5 +7,5 @@ Happy Coding!
 # Indice 
 
 [Cómo instalar Módulos de Magento 2 (Extensiones)](https://github.com/GNUXDAR/Actecnology/wiki/C%C3%B3mo-instalar-M%C3%B3dulos-de-Magento-2-(Extensiones))
-
+[Cómo crear entornos de desarrollo para Magento - NGINX](https://github.com/GNUXDAR/Actecnology/wiki/Como-crear-entornos-de-desarrollo-pata-Magento-en-NGINX)
 
