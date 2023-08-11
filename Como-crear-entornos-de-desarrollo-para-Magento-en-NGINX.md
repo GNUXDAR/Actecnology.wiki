@@ -23,6 +23,11 @@ composer self-update --2		(cambiar de versiones en composer 2 )
 composer self-update --rollback to return to version 1.10.23  
 composer clear-cache   
 
+# En caso de error, Correr con composer
+composer install (en la carpeta del proyecto)
+sudo apt --fix-broken install
+composer install --ignore-platform-req=php
+
 # Instalar nginx
 sudo apt-get install nginx  
 
@@ -62,4 +67,9 @@ shasum -a 512 -c elasticsearch-7.7.1-linux-x86_64.tar.gz.sha512
 tar -xzf elasticsearch-7.7.1-linux-x86_64.tar.gz  
 cd elasticsearch-7.7.1/  
 ./bin/elasticsearch  
+
+# En caso de necesitar librerías adicionales
+[phonetic](https://www.elastic.co/guide/en/elasticsearch/plugins/6.8/analysis-phonetic.html)
+
+sudo bin/elasticsearch-plugin install analysis-phonetic
 
